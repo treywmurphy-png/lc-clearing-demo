@@ -131,3 +131,7 @@ blockquote footer{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
   .quote-wrap{max-width:820px;margin:0 auto;padding:36px}
   .area-grid{grid-template-columns:1fr 1fr;align-items:center}
 }
+
+.hero .sample{right:auto;left:10px;top:10px}
+.loc-card a.btn-orange{color:#1b130e}
+.loc-card a.btn-dark{color:var(--sand)}
